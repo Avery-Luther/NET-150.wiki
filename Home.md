@@ -1,2 +1,3 @@
 Welcome to my NET-150 tech journal!
 * [[Lab 1 1 Network Connectivity testing]]
+* [[Lab 2 Packet Tracer]]
