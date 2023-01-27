@@ -1,0 +1,1 @@
+In this lab, we used the ping command and Wireshark to learn about how LAN network traffic works.
