@@ -3,3 +3,4 @@ Welcome to my NET-150 tech journal!
 * [[Lab 2 Packet Tracer]]
 * [[Lab 3 Observing LAN Activity]]
 * [[Lab 4 ARP Observation]]
+* [[Lab 5 Exploring Brodcast Domains]]
