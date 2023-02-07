@@ -1,0 +1,1 @@
+In this lab, we cleared our ARP tables to observe ARP traffic between our system, the default gateway, other systems on the network, and servers on the internet.
