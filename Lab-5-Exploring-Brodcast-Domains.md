@@ -1,0 +1,1 @@
+In this lab, contrary to its name, we explore pings between two workstations and a ping to google's DNS server. In particular, we looked at the MAC addresses using Wireshark.
