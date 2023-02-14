@@ -1,0 +1,1 @@
+In this lab, we made a simple LAN in packet tracer and observed ARP and the switch's MAC address table.
