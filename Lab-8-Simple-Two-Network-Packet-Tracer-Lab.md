@@ -1,0 +1,1 @@
+In this lab, we used Packet Tracer's simulation mode to observe network traffic through a router between two networks. One thing that I had forgotten from my Network Pro certification was the full command for saving the running configuration on a Cisco router: copy running-config startup-config. I had always just used the shortened copy run start for all of the labs.
