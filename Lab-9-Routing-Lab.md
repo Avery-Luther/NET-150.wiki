@@ -1,0 +1,1 @@
+In this lab, we used Packet Tracer to create a network with a router, and examine traffic between a LAN and the router with a packet sniffer. Along the way, I experienced a little problem when I used straight-through cables between two hosts and the router. It took me a few minutes to realize and switch the cables to cross-over cables.
