@@ -8,3 +8,4 @@ Welcome to my NET-150 tech journal!
 * [Lab 7 Simple Routing Lab & Simulation Mode in Packet Tracer](https://github.com/Avery-Luther/NET-150/wiki/Lab-7-Simple-Routing-Lab-&-Simulation-Mode-in-Packet-Tracer)
 * [[Lab 8 Simple Two Network Packet Tracer Lab]]
 * [[Lab 9 Routing Lab]]
+* [[Lab 10 Classful Subnetting]]
