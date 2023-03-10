@@ -1,0 +1,1 @@
+I'm making a note here because I could not get RIP to work. Use every address space connected to each router when configuring rip.
