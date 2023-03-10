@@ -10,3 +10,4 @@ Welcome to my NET-150 tech journal!
 * [[Lab 9 Routing Lab]]
 * [[Lab 10 Classful Subnetting]]
 * [[Lab 11 VLSM]]
+* [[Mid-Term Packet Tracer]]
