@@ -1,0 +1,12 @@
+In this lab, we converted a network set up to use static routes to use dynamic RIP routes instead. In the CLI follow these steps on each router in the network to do so: <br>
+* en (to elevate privileges)
+* show ip route (shows the routing table)
+* conf t (Config terminal)
+* no ip route oldnetwork.oldnetwork.oldnetwork.oldnetwork netmask.netmask.netmask.netmask oldhop.oldhop.oldhop.oldhop (removes an old static route. do this for each old one)
+* router rip (enter RIP config)
+* version 2 (forces use of RIP v2)
+* network x.x.x.x (enter all connected networks like this)
+* exit (back to config terminal)
+* exit (back out of config terminal)
+* show ip route ( confirm all changes you wanted to make happened)
+* copy run start (saves the running-config)
