@@ -1,0 +1,3 @@
+In this lab, we had to configure two routers with static routes and the other two with RIP. We also had to configure VLANs on another separate network. One issue that everyone ran into was that we couldn't get the interconnect between the static and RIP routes to work with the instructions provided. I solved this problem by setting the gateway of last resort to the first static router. All of the unknown network addresses should be on the static side of the network so while it is a static route, it solves the problem with minimum effort.
+
+I also decided to give trunk access to the two machines on the VLANs so that they could communicate with their router but not each other. This could be circumvented with a proxy so it might not be the best config in the real world.
