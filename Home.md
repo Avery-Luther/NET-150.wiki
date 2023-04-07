@@ -12,3 +12,4 @@ Welcome to my NET-150 tech journal!
 * [[Lab 11 VLSM]]
 * [[Mid-Term Packet Tracer]]
 * [[Lab 10-1 RIP Lab]]
+* [[Lab 10-2 Staic routing, RIP and VLANs]]
