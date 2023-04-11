@@ -1,0 +1,1 @@
+In this lab, I used VLANs to separate 3 different departments on the split between three floors. In order to do this I had to make 3 VLANs on each switch, then give the correct port access for each. On the interconnect between switches, I gave trunk access to each VLAN. 
