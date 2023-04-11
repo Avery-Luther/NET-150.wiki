@@ -13,3 +13,4 @@ Welcome to my NET-150 tech journal!
 * [[Mid-Term Packet Tracer]]
 * [[Lab 10-1 RIP Lab]]
 * [[Lab 10-2 Staic routing, RIP and VLANs]]
+* [[Lab 11-1 VLANs]]
