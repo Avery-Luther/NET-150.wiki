@@ -1,0 +1,2 @@
+In this lab, I used a wireless router to set up a basic WLAN and connected it to a web server. One slight hiccup was that I forgot to use crossover cables for direct connections between hosts(connected the web server before I read the whole doc). I used the Default SSID because I am a bit lazy, also it's easy to remember. The password I used was superSecure.
+[Screen shots of successful wireless connections ](https://drive.google.com/drive/folders/14R8QvHcdG2BvH4sDS1SkLKSDBCHDAnd7?usp=share_link)
